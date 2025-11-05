@@ -1,0 +1,27 @@
+const inventory = {
+  products: {
+    "SKU001": {
+      purchase: "Product A",
+      sale: "SALE",
+      return: Product ,
+      update: 7,
+      validation: "Zone-A",
+      critical: " non return items",
+      warning: " limited time for return",
+      information: "product is returnable or non returnable"
+    }
+  }
+};
+const transactions = [
+  { type: "SALE", productId: "SKU001", quantity: 10, timestamp: "2024-11-01T10:30:00Z" },
+  { type: "PURCHASE", productId: "SKU001", quantity: 100, timestamp: "2024-11-01T14:00:00Z" }
+];
+const threshold = [
+  { type: "CRITICAL", productId: "SKU001", quantity: 10, timestamp: "2024-11-01T10:30:00Z" },
+  { type: "WARNING", productId: "SKU001", quantity: 100, timestamp: "2024-11-01T14:00:00Z" }
+];
+const warehousezone = [
+  { type: "DISTANCE", productId: "SKU001" },
+  { type: "MAPING", productId: "SKU001" }
+];
+
